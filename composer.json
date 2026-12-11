@@ -1,0 +1,60 @@
+{
+    "name": "pagedpdf/pagedpdf-php",
+    "description": "PHP and Laravel client for the PagedPDF HTML to PDF API. Send HTML, get a PDF back, with no Chrome or Node on your server.",
+    "type": "library",
+    "keywords": ["pdf", "html to pdf", "html-to-pdf", "laravel", "laravel pdf", "pdf api", "invoice", "chrome", "puppeteer", "browsershot", "dompdf"],
+    "homepage": "https://pagedpdf.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "PagedPDF",
+            "homepage": "https://pagedpdf.com"
+        }
+    ],
+    "support": {
+        "docs": "https://pagedpdf.com/docs/",
+        "issues": "https://github.com/codynaut/pagedpdf-php/issues",
+        "source": "https://github.com/codynaut/pagedpdf-php"
+    },
+    "require": {
+        "php": "^8.1",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.5",
+        "psr/log": "^1.1 || ^2.0 || ^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+    },
+    "suggest": {
+        "illuminate/support": "Lets the package register itself in a Laravel app (10 to 13)."
+    },
+    "autoload": {
+        "psr-4": {
+            "PagedPdf\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PagedPdf\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "PagedPdf\\Laravel\\PagedPdfServiceProvider"
+            ],
+            "aliases": {
+                "PagedPdf": "PagedPdf\\Laravel\\Facades\\PagedPdf"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
